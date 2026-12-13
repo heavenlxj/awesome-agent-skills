@@ -37,7 +37,7 @@ git clone <skill-repo> ~/.claude/skills/<skill-name>
 ```
 
 Or browse the marketplace version with previews and live demos:
-**[skillora.studio](https://skillora.studio)**
+**skillora.studio** — *launching soon*
 
 ## Categories
 
