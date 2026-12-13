@@ -1,0 +1,14 @@
+{
+  "name": "awesome-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated, license-clear list of installable agent skills",
+  "scripts": {
+    "build": "node scripts/build-readme.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build-readme.mjs --check",
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

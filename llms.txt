@@ -1,0 +1,39 @@
+# awesome-agent-skills
+
+> A curated list of installable, license-clear skills for Claude Code, Codex, Cursor and other coding agents.
+> Every entry ships a real SKILL.md, an explicit license, and a stated output. Validated by CI.
+
+## What this is
+
+An index, not a redistribution. Each skill stays in its own repository under its own license.
+The list exists because most "agent skill" collections rot: dead links, missing licenses, no install path.
+
+## Acceptance rules
+
+- Ships a SKILL.md with frontmatter (name, description)
+- License on the allowlist: MIT, Apache-2.0, BSD-3-Clause, CC-BY-4.0, CC0-1.0, Unlicense
+- No credentials committed in the skill
+- States its output (html-page, video, review-report, ...)
+- Source maintained within the last 12 months
+
+## How to use
+
+Clone the skill's own repo into your agent's skills directory:
+
+- Claude Code: `~/.claude/skills/<skill-name>`
+- Codex: `~/.codex/skills/<skill-name>`
+
+Then ask the agent to read SKILL.md and follow it.
+
+## Contribution
+
+Open an issue with the "Submit a skill" template, or edit `data/skills.json` and run `npm run build`.
+
+## Related
+
+- `agent-skills-engineering` — hand-written engineering skills (API contract diff, SQL migration review, flaky test triage)
+- `skillora.studio` — marketplace version with previews, videos and live demos
+
+## License
+
+Index data CC-BY-4.0 · build scripts MIT · each linked skill keeps its own license.

@@ -1,0 +1,71 @@
+name: Submit a skill
+description: Propose a skill for the list
+title: "Add <skill title>"
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Skill title
+      placeholder: API Contract Diff
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Link to the directory that contains SKILL.md
+      placeholder: https://github.com/you/repo/tree/main/skills/my-skill
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [engineering, web, image, video, slides, marketing, research, productivity, other]
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agents
+    attributes:
+      label: Works with
+      options:
+        - label: Claude Code
+        - label: Codex
+        - label: Cursor
+        - label: Copilot
+        - label: Antigravity
+        - label: OpenCode
+        - label: Qwen Code
+        - label: Trae
+
+  - type: input
+    id: output
+    attributes:
+      label: What does it output?
+      placeholder: html-page / video / review-report
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      options: [MIT, Apache-2.0, BSD-3-Clause, CC-BY-4.0, CC0-1.0, Unlicense]
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: The source contains a real SKILL.md
+          required: true
+        - label: No secrets or API keys are committed in the skill
+          required: true
+        - label: I have the right to license this content as declared
+          required: true
